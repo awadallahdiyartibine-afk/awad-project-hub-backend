@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Env
+.env
+
+# Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# OS
+.DS_Store
+Thumbs.db
